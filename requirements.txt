@@ -1,12 +1,14 @@
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-qiskit
-qiskit-aer
-networkx
-dimod
-dwave-networkx
-dwave-system
+# Tested with Python 3.13 and the versions in brackets (December 2026).
+numpy>=1.24          # [2.5.3]
+pandas>=2.0          # [3.0.5]
+matplotlib>=3.7      # [3.11.2]
+seaborn>=0.13        # [0.13.2]
+scikit-learn>=1.3    # [1.10.0]
+qiskit>=1.0,<3       # [2.6.3]  notebooks use the Qiskit 1.x+ API
+qiskit-aer>=0.14     # [0.18.4]
+networkx>=3.0        # [3.7]
+dimod>=0.12          # [0.12.24]
+dwave-networkx>=0.8
+dwave-system>=1.20   # [1.37.0] only needed for real QPU runs
+dwave-samplers>=1.0  # [1.9.0]  simulated-annealing fallback without D-Wave credentials
 jupyter
